@@ -1,0 +1,8 @@
+[
+  {
+    "id": "temperature",
+    "title": "體溫記錄／查詢",
+    "file": "projects/temperature.aia",
+    "desc": "送出座號與體溫到 Google 表單，並從試算表查詢紀錄"
+  }
+]
